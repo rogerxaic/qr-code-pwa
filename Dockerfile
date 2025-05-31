@@ -14,14 +14,15 @@ COPY . .
 # Build the app using Vite
 RUN npm run build
 
+
+
 # --- Stage 2: Serve with Nginx ---
 FROM nginx:alpine
 
 # Copy built files to Nginx's public folder
-COPY --from=builder /app/dist /usr/share/nginx/html
+COPY --from=builder /app/build /usr/share/nginx/html
 
 RUN ls -hsal /usr/share/nginx/html/*
-
 
 # Optional: Replace default Nginx config (optional but good practice for SPAs)
 COPY nginx.conf /etc/nginx/conf.d/default.conf
