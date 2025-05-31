@@ -1,13 +1,41 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@font-face {
+    font-family: "Heading-Now-Trial-67-Extrabold";
+    src: url("../public/fonts/Heading-Now-Trial-67-Extrabold.ttf.woff") format("woff"),
+        url("../public/fonts/Heading-Now-Trial-67-Extrabold.ttf.svg#Heading-Now-Trial-67-Extrabold")
+            format("svg"),
+        url("../public/fonts/Heading-Now-Trial-67-Extrabold.ttf.eot"),
+        url("../public/fonts/Heading-Now-Trial-67-Extrabold.ttf.eot?#iefix")
+            format("embedded-opentype");
+    font-weight: normal;
+    font-style: normal;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+        "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+        "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Orange progress bar styles */
+.orange-progress {
+    background-color: white;
+    height: 10px;
+    width: 100%;
+    border: none;
+    overflow: hidden;
+}
+.orange-progress::-webkit-progress-bar {
+    background-color: white;
+}
+.orange-progress::-webkit-progress-value {
+    background-color: rgb(254, 112, 0);
+}
+.orange-progress::-moz-progress-bar {
+    background-color: rgb(254, 112, 0);
+}
+.orange-progress::-ms-fill {
+    background-color: rgb(254, 112, 0);
 }
