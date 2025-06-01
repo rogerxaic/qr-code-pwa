@@ -1,6 +1,7 @@
 {
   "name": "QR Code Generator",
   "short_name": "QR Code Generator",
+  "start_url": "/",
   "icons": [
     {
       "src": "/icons/web-app-manifest-192x192.png",
